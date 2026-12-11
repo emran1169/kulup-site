@@ -7,7 +7,7 @@ export default function Home() {
         <a className="brand" href="#" aria-label="KAÖT ana sayfa">
           <Image
             className="brand-logo"
-            src="/kaot-logo.jpg"
+            src="/kaot-logo.png"
             alt="KAÖT logosu"
             width={56}
             height={56}
@@ -141,7 +141,7 @@ export default function Home() {
       <section className="join" id="katil">
         <div className="join-mark" aria-hidden="true">
           <Image
-            src="/kaot-logo.jpg"
+            src="/kaot-logo.png"
             alt=""
             width={260}
             height={260}
@@ -160,7 +160,7 @@ export default function Home() {
         <a className="brand footer-brand" href="#">
           <Image
             className="brand-logo"
-            src="/kaot-logo.jpg"
+            src="/kaot-logo.png"
             alt="KAÖT logosu"
             width={56}
             height={56}
