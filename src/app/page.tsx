@@ -1,69 +1,161 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <main>
+      <nav className="nav" aria-label="Ana navigasyon">
+        <a className="brand" href="#" aria-label="KAÖT ana sayfa">
+          <span className="brand-mark">KA</span>
+          <span>ÖT</span>
+        </a>
+        <div className="nav-links">
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#etkinlikler">Etkinlikler</a>
+          <a href="#ekibimiz">Ekibimiz</a>
+        </div>
+        <a className="nav-button" href="#katil">Bize Katıl</a>
+      </nav>
+
+      <section className="hero">
+        <div className="hero-orb hero-orb-one" />
+        <div className="hero-orb hero-orb-two" />
+        <div className="hero-content">
+          <div className="eyebrow">
+            <span className="eyebrow-dot" />
+            Her kültürden bir hikâye
+          </div>
+          <h1>
+            Farklılıkta
+            <br />
+            <em>birlikteyiz.</em>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="hero-copy">
+            Kültürler arası bağlantılar kuruyor, yeni bakış açıları keşfediyor
+            ve kampüsün her köşesinde birlikte öğreniyoruz.
           </p>
+          <div className="hero-actions">
+            <a className="primary-button" href="#katil">
+              Topluluğa katıl
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a className="text-button" href="#etkinlikler">
+              Etkinlikleri keşfet <span aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+
+        <div className="hero-art" aria-label="Kültürlerarası Öğrenci Topluluğu">
+          <div className="orbit orbit-one" />
+          <div className="orbit orbit-two" />
+          <div className="orbit orbit-three" />
+          <div className="world-card">
+            <div className="world-grid" />
+            <span className="world-line world-line-one" />
+            <span className="world-line world-line-two" />
+            <span className="world-line world-line-three" />
+          </div>
+          <div className="art-label art-label-one">
+            <span>TR</span>
+          </div>
+          <div className="art-label art-label-two">
+            <span>EN</span>
+          </div>
+          <div className="art-label art-label-three">
+            <span>FR</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="ticker" aria-label="Kulüp değerleri">
+        <div className="ticker-track">
+          <span>KÜLTÜREL BİRLIK</span><b>✦</b>
+          <span>YENİ DOSTLUKLAR</span><b>✦</b>
+          <span>ORTAK HIKAYELER</span><b>✦</b>
+          <span>YARATICI FIKIRLER</span><b>✦</b>
+          <span>KÜLTÜREL BIRLIK</span><b>✦</b>
+        </div>
+      </section>
+
+      <section className="about" id="hakkimizda">
+        <div>
+          <p className="section-kicker">Bizi biz yapan şey</p>
+          <h2>Birbirimizden<br />öğreniyoruz.</h2>
+        </div>
+        <div className="about-copy">
+          <p>
+            KAÖT, öğrencilerin kültürel çeşitliliği deneyimleyebileceği,
+            kaynaştığı ve kendini ifade edebileceği sıcak bir topluluktur.
+          </p>
+          <a href="#ekibimiz">Bizi tanıyın <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section className="events" id="etkinlikler">
+        <div className="section-heading">
+          <div>
+            <p className="section-kicker">Bir araya geliyoruz</p>
+            <h2>Yaklaşan etkinlikler</h2>
+          </div>
+          <a className="outline-button" href="#">Tüm etkinlikler <span>→</span></a>
+        </div>
+
+        <div className="event-grid">
+          <article className="event-card event-card-featured">
+            <div className="event-date">
+              <strong>18</strong>
+              <span>ARA</span>
+            </div>
+            <div className="event-shape" aria-hidden="true">
+              <span className="shape-circle" />
+              <span className="shape-line shape-line-a" />
+              <span className="shape-line shape-line-b" />
+            </div>
+            <div className="event-info">
+              <span className="event-tag">Etkinlik serisi</span>
+              <h3>Dünya Mutfakları<br />Buluşması</h3>
+              <p>Öğrenci Sosyal Alanı · 18.30</p>
+            </div>
+          </article>
+
+          <article className="event-card event-card-green">
+            <div className="event-date">
+              <strong>27</strong>
+              <span>ARA</span>
+            </div>
+            <div className="event-symbol" aria-hidden="true">◎</div>
+            <div className="event-info">
+              <span className="event-tag">Konuşma</span>
+              <h3>Kültürlerarası<br />İletişim</h3>
+              <p>Konferans Salonu · 17.00</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className="join" id="katil">
+        <div className="join-mark" aria-hidden="true">
+          <span>KA</span>
+          <span>ÖT</span>
+        </div>
+        <div className="join-copy">
+          <p className="section-kicker">Sen de aramıza katıl</p>
+          <h2>Yeni hikâyene<br />birlikte başlayalım.</h2>
+          <a className="primary-button primary-button-light" href="mailto:kaot@universite.edu">
+            İletişime geç <span aria-hidden="true">↗</span>
           </a>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <footer id="ekibimiz">
+        <a className="brand footer-brand" href="#">
+          <span className="brand-mark">KA</span>
+          <span>ÖT</span>
+        </a>
+        <p>Farklı kültürlerden, ortak bir gelecek için.</p>
+        <div className="footer-links">
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="mailto:kaot@universite.edu">E-posta</a>
+        </div>
+      </footer>
+    </main>
   );
 }
