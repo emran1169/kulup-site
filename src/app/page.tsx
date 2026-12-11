@@ -1,17 +1,25 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <main>
       <nav className="nav" aria-label="Ana navigasyon">
         <a className="brand" href="#" aria-label="KAÖT ana sayfa">
-          <span className="brand-mark">KA</span>
-          <span>ÖT</span>
+          <Image
+            className="brand-logo"
+            src="/kaot-logo.jpg"
+            alt="KAÖT logosu"
+            width={56}
+            height={56}
+            priority
+          />
         </a>
         <div className="nav-links">
           <a href="#hakkimizda">Hakkımızda</a>
           <a href="#etkinlikler">Etkinlikler</a>
           <a href="#ekibimiz">Ekibimiz</a>
         </div>
-        <a className="nav-button" href="#katil">Bize Katıl</a>
+        <a className="nav-button" href="https://chat.whatsapp.com/DtJjMfHhbNY3GsR3XvU8sQ">Bize Katıl</a>
       </nav>
 
       <section className="hero">
@@ -32,7 +40,7 @@ export default function Home() {
             ve kampüsün her köşesinde birlikte öğreniyoruz.
           </p>
           <div className="hero-actions">
-            <a className="primary-button" href="#katil">
+            <a className="primary-button" href="https://chat.whatsapp.com/DtJjMfHhbNY3GsR3XvU8sQ">
               Topluluğa katıl
               <span aria-hidden="true">↗</span>
             </a>
@@ -132,13 +140,17 @@ export default function Home() {
 
       <section className="join" id="katil">
         <div className="join-mark" aria-hidden="true">
-          <span>KA</span>
-          <span>ÖT</span>
+          <Image
+            src="/kaot-logo.jpg"
+            alt=""
+            width={260}
+            height={260}
+          />
         </div>
         <div className="join-copy">
           <p className="section-kicker">Sen de aramıza katıl</p>
           <h2>Yeni hikâyene<br />birlikte başlayalım.</h2>
-          <a className="primary-button primary-button-light" href="mailto:kaot@universite.edu">
+          <a className="primary-button primary-button-light" href="https://chat.whatsapp.com/DtJjMfHhbNY3GsR3XvU8sQ">
             İletişime geç <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -146,8 +158,13 @@ export default function Home() {
 
       <footer id="ekibimiz">
         <a className="brand footer-brand" href="#">
-          <span className="brand-mark">KA</span>
-          <span>ÖT</span>
+          <Image
+            className="brand-logo"
+            src="/kaot-logo.jpg"
+            alt="KAÖT logosu"
+            width={56}
+            height={56}
+          />
         </a>
         <p>Farklı kültürlerden, ortak bir gelecek için.</p>
         <div className="footer-links">
