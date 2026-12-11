@@ -138,8 +138,8 @@ export default function Home() {
         </a>
         <p>Farklı kültürlerden, ortak bir gelecek için.</p>
         <div className="footer-links">
-          <a href="#">Instagram</a>
-          <a href="#">LinkedIn</a>
+          <a href="https://www.instagram.com/esogukaot/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.linkedin.com/in/kültürlerarası-öğrenci-topluluğu-14ba0a455/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="mailto:kaot@universite.edu">E-posta</a>
         </div>
       </footer>
