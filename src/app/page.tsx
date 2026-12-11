@@ -102,40 +102,10 @@ export default function Home() {
             <p className="section-kicker">Bir araya geliyoruz</p>
             <h2>Yaklaşan etkinlikler</h2>
           </div>
-          <a className="outline-button" href="#">Tüm etkinlikler <span>→</span></a>
+          <span className="outline-button">Tüm etkinlikler</span>
         </div>
 
-        <div className="event-grid">
-          <article className="event-card event-card-featured">
-            <div className="event-date">
-              <strong>18</strong>
-              <span>ARA</span>
-            </div>
-            <div className="event-shape" aria-hidden="true">
-              <span className="shape-circle" />
-              <span className="shape-line shape-line-a" />
-              <span className="shape-line shape-line-b" />
-            </div>
-            <div className="event-info">
-              <span className="event-tag">Etkinlik serisi</span>
-              <h3>Dünya Mutfakları<br />Buluşması</h3>
-              <p>Öğrenci Sosyal Alanı · 18.30</p>
-            </div>
-          </article>
-
-          <article className="event-card event-card-green">
-            <div className="event-date">
-              <strong>27</strong>
-              <span>ARA</span>
-            </div>
-            <div className="event-symbol" aria-hidden="true">◎</div>
-            <div className="event-info">
-              <span className="event-tag">Konuşma</span>
-              <h3>Kültürlerarası<br />İletişim</h3>
-              <p>Konferans Salonu · 17.00</p>
-            </div>
-          </article>
-        </div>
+        <div className="coming-soon">ÇOK YAKINDA</div>
       </section>
 
       <section className="join" id="katil">
