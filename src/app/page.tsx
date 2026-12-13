@@ -3,7 +3,7 @@ import Image from "next/image";
 const teamRoles = [
   "Kulüp Başkanı",
   "Kulüp Başkan Yardımcısı",
-  "Sekreter",
+  "Kulüp Sekreteri",
   "Sosyal Medya Sorumlusu",
   "Sosyal Medya Sorumlusu",
   "İletişim Koordinatörlüğü",
