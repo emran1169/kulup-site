@@ -30,7 +30,7 @@ export default function Home() {
           />
         </a>
         <div className="nav-links">
-          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#misyon-vizyon">Hakkımızda</a>
           <a href="#etkinlikler">Etkinlikler</a>
           <a href="#ekibimiz">Ekibimiz</a>
         </div>
@@ -80,6 +80,15 @@ export default function Home() {
           <div className="art-label art-label-three">
             <span>FR</span>
           </div>
+          <div className="art-label art-label-four">
+            <span>ES</span>
+          </div>
+          <div className="art-label art-label-five">
+            <span>DE</span>
+          </div>
+          <div className="art-label art-label-six">
+            <span>AR</span>
+          </div>
         </div>
       </section>
 
@@ -113,7 +122,6 @@ export default function Home() {
             <p className="section-kicker">Bir araya geliyoruz</p>
             <h2>Yaklaşan etkinlikler</h2>
           </div>
-          <span className="outline-button">Tüm etkinlikler</span>
         </div>
 
         <article className="event-poster" aria-label="Game Night etkinlik hatırlatması">
@@ -135,7 +143,7 @@ export default function Home() {
         </article>
       </section>
 
-      <section className="values" aria-labelledby="values-title">
+      <section className="values" id="misyon-vizyon" aria-labelledby="values-title">
         <div className="values-heading">
           <p className="section-kicker">Ortak bir gelecek için</p>
           <h2 id="values-title">Misyonumuz &amp; Vizyonumuz</h2>
@@ -143,7 +151,6 @@ export default function Home() {
         <div className="values-grid">
           <article className="value-card">
             <div className="value-card-top">
-              <span className="value-index">01</span>
               <span className="value-symbol" aria-hidden="true">✦</span>
             </div>
             <h3>Misyonumuz</h3>
@@ -158,7 +165,6 @@ export default function Home() {
           </article>
           <article className="value-card">
             <div className="value-card-top">
-              <span className="value-index">02</span>
               <span className="value-symbol" aria-hidden="true">✦</span>
             </div>
             <h3>Vizyonumuz</h3>
