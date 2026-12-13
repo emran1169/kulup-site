@@ -53,10 +53,19 @@ export default function Home() {
           <div className="hero-actions">
             <a className="primary-button" href="https://chat.whatsapp.com/DtJjMfHhbNY3GsR3XvU8sQ">
               Topluluğa katıl
-              <span aria-hidden="true">↗</span>
+              <span className="button-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
             </a>
             <a className="text-button" href="#etkinlikler">
-              Etkinlikleri keşfet <span aria-hidden="true">↓</span>
+              Etkinlikleri keşfet
+              <span className="text-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 5v14m-6-6 6 6 6-6" />
+                </svg>
+              </span>
             </a>
           </div>
         </div>
@@ -191,7 +200,12 @@ export default function Home() {
           <p className="section-kicker">Sen de aramıza katıl</p>
           <h2>Yeni hikâyene<br />birlikte başlayalım.</h2>
           <a className="primary-button primary-button-light" href="https://chat.whatsapp.com/DtJjMfHhbNY3GsR3XvU8sQ">
-            İletişime geç <span aria-hidden="true">↗</span>
+            İletişime geç
+            <span className="button-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg>
+            </span>
           </a>
         </div>
       </section>
