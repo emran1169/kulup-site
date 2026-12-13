@@ -94,11 +94,10 @@ export default function Home() {
 
       <section className="ticker" aria-label="Kulüp değerleri">
         <div className="ticker-track">
-          <span>KÜLTÜREL BİRLIK</span><b>✦</b>
-          <span>YENİ DOSTLUKLAR</span><b>✦</b>
-          <span>ORTAK HIKAYELER</span><b>✦</b>
-          <span>YARATICI FIKIRLER</span><b>✦</b>
-          <span>KÜLTÜREL BIRLIK</span><b>✦</b>
+          <span>KÜLTÜREL BİRLİK <b>✦</b></span>
+          <span>YENİ DOSTLUKLAR <b>✦</b></span>
+          <span>ORTAK HİKÂYELER <b>✦</b></span>
+          <span>YARATICI FİKİRLER <b>✦</b></span>
         </div>
       </section>
 
@@ -206,8 +205,6 @@ export default function Home() {
           {teamRoles.map((role, index) => (
             <article className="team-card" key={`${role}-${index}`}>
               <div className="team-photo" role="img" aria-label={`${role} için fotoğraf alanı`}>
-                <span className="photo-placeholder-icon" aria-hidden="true">+</span>
-                <span>Fotoğraf alanı</span>
               </div>
               <h3>{role}</h3>
             </article>
