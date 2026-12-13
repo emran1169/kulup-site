@@ -1,5 +1,20 @@
 import Image from "next/image";
 
+const teamRoles = [
+  "Kulüp Başkanı",
+  "Kulüp Başkan Yardımcısı",
+  "Sekreter",
+  "Sosyal Medya Sorumlusu",
+  "Sosyal Medya Sorumlusu",
+  "İletişim Koordinatörlüğü",
+  "İletişim Koordinatörlüğü",
+  "Sosyal Etkinlik Koordinatörlüğü",
+  "Sosyal Etkinlik Koordinatörlüğü",
+  "Finans ve Sponsor Koordinatörlüğü",
+  "Finans ve Sponsor Koordinatörlüğü",
+  "Finans ve Sponsor Koordinatörlüğü",
+];
+
 export default function Home() {
   return (
     <main>
@@ -26,14 +41,10 @@ export default function Home() {
         <div className="hero-orb hero-orb-one" />
         <div className="hero-orb hero-orb-two" />
         <div className="hero-content">
-          <div className="eyebrow">
-            <span className="eyebrow-dot" />
-            Her kültürden bir hikâye
-          </div>
           <h1>
-            Farklılıkta
+            Kültürler
             <br />
-            <em>birlikteyiz.</em>
+            <em>buluşuyor.</em>
           </h1>
           <p className="hero-copy">
             Kültürler arası bağlantılar kuruyor, yeni bakış açıları keşfediyor
@@ -105,7 +116,61 @@ export default function Home() {
           <span className="outline-button">Tüm etkinlikler</span>
         </div>
 
-        <div className="coming-soon">ÇOK YAKINDA</div>
+        <article className="event-poster" aria-label="Game Night etkinlik hatırlatması">
+          <div className="poster-date">
+            <span className="poster-day">21</span>
+            <span className="poster-month">ARALIK</span>
+            <span className="poster-weekday">PAZARTESİ</span>
+          </div>
+          <div className="poster-details">
+            <p className="poster-kicker">Takvimine not et · KAÖT buluşması</p>
+            <h3>GAME<br /><span>NIGHT</span></h3>
+            <div className="poster-rule" />
+            <div className="poster-meta">
+              <p><span>SAAT</span>19.00</p>
+              <p><span>YER</span>Meeple Board Game Cafe</p>
+            </div>
+          </div>
+          <div className="poster-stamp" aria-hidden="true">OYUN<br />BAŞLASIN</div>
+        </article>
+      </section>
+
+      <section className="values" aria-labelledby="values-title">
+        <div className="values-heading">
+          <p className="section-kicker">Ortak bir gelecek için</p>
+          <h2 id="values-title">Misyonumuz &amp; Vizyonumuz</h2>
+        </div>
+        <div className="values-grid">
+          <article className="value-card">
+            <div className="value-card-top">
+              <span className="value-index">01</span>
+              <span className="value-symbol" aria-hidden="true">✦</span>
+            </div>
+            <h3>Misyonumuz</h3>
+            <p>
+              Farklı coğrafyalardan, dillerden ve yaşam tarzlarından gelen
+              öğrencileri aynı çatı altında buluşturarak kampüste gerçek bir
+              paylaşım kültürü inşa etmek. Düzenlediğimiz söyleşiler, kültür
+              günleri, sanat atölyeleri ve sosyal etkinliklerle ön yargıları
+              kırmayı; her öğrencinin kendini ifade edebileceği kapsayıcı,
+              samimi ve üretken bir ortam sunmayı hedefliyoruz.
+            </p>
+          </article>
+          <article className="value-card">
+            <div className="value-card-top">
+              <span className="value-index">02</span>
+              <span className="value-symbol" aria-hidden="true">✦</span>
+            </div>
+            <h3>Vizyonumuz</h3>
+            <p>
+              Kültürel çeşitliliği yalnızca bir tema değil, üniversite yaşamının
+              en güçlü dinamiği haline getiren öncü bir öğrenci topluluğu olmak.
+              Yerli ve uluslararası öğrenciler arasında kalıcı dostluklar
+              kurulan, farklı fikirlerin ortak projelere dönüştüğü ve kampüs
+              sınırlarını aşan ilham verici bir etkileşim ağı yaratmak.
+            </p>
+          </article>
+        </div>
       </section>
 
       <section className="join" id="katil">
@@ -126,7 +191,25 @@ export default function Home() {
         </div>
       </section>
 
-      <footer id="ekibimiz">
+      <section className="team" id="ekibimiz" aria-labelledby="team-title">
+        <div className="team-heading">
+          <p className="section-kicker">Birlikte üretiyor, birlikte büyüyoruz</p>
+          <h2 id="team-title">EKİBİMİZ</h2>
+        </div>
+        <div className="team-grid">
+          {teamRoles.map((role, index) => (
+            <article className="team-card" key={`${role}-${index}`}>
+              <div className="team-photo" role="img" aria-label={`${role} için fotoğraf alanı`}>
+                <span className="photo-placeholder-icon" aria-hidden="true">+</span>
+                <span>Fotoğraf alanı</span>
+              </div>
+              <h3>{role}</h3>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <footer>
         <a className="brand footer-brand" href="#">
           <Image
             className="brand-logo"
@@ -140,7 +223,8 @@ export default function Home() {
         <div className="footer-links">
           <a href="https://www.instagram.com/esogukaot/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://www.linkedin.com/in/kültürlerarası-öğrenci-topluluğu-14ba0a455/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:kaot@universite.edu">E-posta</a>
+          <a href="https://www.youtube.com/@esogükaöt" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="mailto:esogukaot@gmail.com">E-posta</a>
         </div>
       </footer>
     </main>
