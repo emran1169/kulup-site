@@ -149,6 +149,23 @@ export default function Home() {
           </div>
           <div className="poster-stamp" aria-hidden="true">OYUN<br />BAŞLASIN</div>
         </article>
+        <article className="event-poster event-poster-party" aria-label="24 Aralık Perşembe Yılbaşı Partisi">
+          <div className="poster-date">
+            <span className="poster-day">24</span>
+            <span className="poster-month">ARALIK</span>
+            <span className="poster-weekday">PERŞEMBE</span>
+          </div>
+          <div className="poster-details">
+            <p className="poster-kicker">KAÖT yılbaşı buluşması</p>
+            <h3 className="poster-title-long">YILBAŞI<br /><span>PARTİSİ</span></h3>
+            <div className="poster-rule" />
+            <div className="poster-meta">
+              <p><span>SAAT</span>20.00</p>
+              <p><span>YER</span>2020 Club</p>
+            </div>
+          </div>
+          <div className="poster-stamp" aria-hidden="true">YENİ YIL<br />BULUŞMASI</div>
+        </article>
       </section>
 
       <section className="values" id="misyon-vizyon" aria-labelledby="values-title">

@@ -249,6 +249,7 @@ a { color: inherit; text-decoration: none; }
   background: var(--navy);
   color: #fff;
 }
+.event-poster + .event-poster { margin-top: 20px; }
 .event-poster::before,
 .event-poster::after {
   content: "";
@@ -312,6 +313,10 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: -6px;
 }
 .poster-details h3 span { color: #d7b843; }
+.poster-details h3.poster-title-long {
+  font-size: clamp(42px, 6.6vw, 82px);
+  letter-spacing: -5px;
+}
 .poster-rule {
   width: 100%;
   height: 1px;
@@ -484,6 +489,7 @@ footer p { text-align:center; font-weight:700; }
   .poster-date { min-height: 160px; }
   .poster-day { font-size: 76px; }
   .poster-details h3 { font-size: clamp(48px, 12vw, 70px); letter-spacing: -4px; }
+  .poster-details h3.poster-title-long { font-size: clamp(38px, 10vw, 58px); letter-spacing: -3px; }
   .poster-meta { gap: 14px 24px; }
   .poster-meta p { font-size: 14px; }
   .poster-stamp { display:none; }
